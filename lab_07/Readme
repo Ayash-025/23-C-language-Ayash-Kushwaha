@@ -1,1 +1,5 @@
-.
+Q4 Write a C program to print numbers from 1 to 50 using a loop, but skip the multiples of 5 using the continue statement.
+
+Q5 Write a C program to print numbers from 1 to 100 and stop the loop when the number reaches 50 using the break statement.
+
+Q6 Write a C program to find the largest and smallest elements in a one-dimensional array..
