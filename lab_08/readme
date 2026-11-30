@@ -1,1 +1,10 @@
-.
+Q7 Write a C program to find the length of a string and copy one string into another using standard string functions.
+
+Q8 Write a C program to concatenate two strings and compare two strings using standard string library functions.
+
+Q9 Write a C program to print the following pattern using nested loops:
+1
+1 2
+1 2 3
+1 2 3 4
+1 2 3 4 5.
