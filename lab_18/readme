@@ -1,1 +1,5 @@
-.
+Q.16 Write a C program using an array of structures to store the details of five students and display the student who has obtained the highest marks.
+
+Q.17 Write a C program using an array inside a structure to store the marks of five subjects of a student and calculate the total and percentage.
+
+Q.18 Write a C program using a structure inside another structure to store student details, including name, roll number and date of birth..
